@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Tedi",
+    "slug": "tedi-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "tediapp",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0A0F"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tedi.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Tedi uses your location to show nearby places.",
+        "NSCameraUsageDescription": "Tedi uses your camera to add photos.",
+        "NSPhotoLibraryUsageDescription": "Tedi accesses your photos to upload place photos."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A0A0F"
+      },
+      "package": "com.tedi.app"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-location",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Tedi to access your photos.",
+          "cameraPermission": "Allow Tedi to use your camera."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
